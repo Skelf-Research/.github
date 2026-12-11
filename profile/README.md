@@ -94,6 +94,18 @@ We don't write papers and leave the code as an exercise for the reader. Every pr
 
 </details>
 
+<details open>
+<summary><b>🔬 Neo Lab · hardware</b></summary>
+
+Our silicon division: post-GPU chips for inference-first and agent-first computing. Rust-generated RTL, FPGA-validated, spec-first.
+
+| Project | | Links |
+|---|---|---|
+| **AXON-1** | Purpose-built LLM inference ASIC — 64 systolic GEMM tiles, hardware Flash Attention &amp; PagedAttention, 52-μop ISA in silicon | [code](https://github.com/Skelf-Research/axon-1) |
+| **POLIS** | Secure, agent-oriented manycore SoC — RISC-V core array, hardware mailboxes, XY-routed NoC, per-agent enclaves | [code](https://github.com/Skelf-Research/polis) |
+
+</details>
+
 ## 🧪 Why we build in the open
 
 - **Reproducible or it didn't happen.** Every claim ships with the code and benchmark that back it.
