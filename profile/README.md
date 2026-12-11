@@ -66,7 +66,6 @@ We don't write papers and leave the code as an exercise for the reader. Every pr
 |---|---|---|
 | **promptel** | A declarative DSL for LLM prompts — write once, run across providers | [site](https://promptel.skelfresearch.com) · [docs](https://docs.skelfresearch.com/promptel) · [code](https://github.com/Skelf-Research/promptel) |
 | **blogus** | `package.lock` for AI prompts — version prompts like dependencies | [site](https://blogus.skelfresearch.com) · [docs](https://docs.skelfresearch.com/blogus) · [code](https://github.com/Skelf-Research/blogus) |
-| **route-switch** | OpenAI-compatible LLM gateway with self-improving prompts | [site](https://route-switch.skelfresearch.com) · [docs](https://docs.skelfresearch.com/route-switch) · [code](https://github.com/Skelf-Research/route-switch) |
 | **perishable** | Ship AI features without shipping your API keys | [site](https://perishable.skelfresearch.com) · [docs](https://docs.skelfresearch.com/perishable) · [code](https://github.com/Skelf-Research/perishable) |
 | **anouk** | Build AI-powered browser extensions in minutes | [site](https://anouk.skelfresearch.com) · [docs](https://docs.skelfresearch.com/anouk) · [code](https://github.com/Skelf-Research/anouk) |
 | **direktor** | AI text-to-video pipeline — turn articles into narrated videos | [site](https://direktor.skelfresearch.com) · [docs](https://docs.skelfresearch.com/direktor) · [code](https://github.com/Skelf-Research/direktor) |
