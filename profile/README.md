@@ -95,7 +95,7 @@ We don't write papers and leave the code as an exercise for the reader. Every pr
 
 ## 🔬 Skelf Labs
 
-Our neo lab has its own org: **[Skelf Labs](https://github.com/skelf-labs)**. It holds model research (memory-native models, weight-space programming, small-model families), GPU runtimes ([gpuemu](https://github.com/skelf-labs/gpuemu), gpuabi, obuka), silicon (AXON-1, POLIS) and simulation (popgen, rus, [waremax](https://github.com/skelf-labs/waremax)).
+Our neo AI lab works from model weights down to silicon: **[Skelf Labs](https://github.com/skelf-labs)**. Open releases there include [gpuemu](https://github.com/skelf-labs/gpuemu) and [waremax](https://github.com/skelf-labs/waremax).
 
 ## 🧪 Why we build in the open
 
