@@ -24,7 +24,7 @@ We don't write papers and leave the code as an exercise for the reader. Every pr
 
 > **[gpuemu](https://gpuemu.skelfresearch.com)** &nbsp;·&nbsp; `Rust`
 > Your CUDA/Triton kernel passes `torch.allclose` and still ships a silent bug. gpuemu catches the ones that slip through — **10/10 LLM-style kernel bugs, 0 false positives, and no GPU required.**
-> [site](https://gpuemu.skelfresearch.com) · [docs](https://docs.skelfresearch.com/gpuemu) · [code](https://github.com/Skelf-Research/gpuemu)
+> [site](https://gpuemu.skelfresearch.com) · [docs](https://docs.skelfresearch.com/gpuemu) · [code](https://github.com/skelf-labs/gpuemu)
 
 > **[tessera](https://tessera.skelfresearch.com)** &nbsp;·&nbsp; `Python`
 > Metadata-private messaging: hide *who talks to whom*, not just the payload. Schnorr zero-knowledge proofs + (ε,δ)-differentially-private cover traffic, **no central authority.**
@@ -89,21 +89,13 @@ We don't write papers and leave the code as an exercise for the reader. Every pr
 | Project | | Links |
 |---|---|---|
 | **numaperf** | A NUMA-first runtime for latency-critical Rust | [site](https://numaperf.skelfresearch.com) · [docs](https://docs.skelfresearch.com/numaperf) · [code](https://github.com/Skelf-Research/numaperf) |
-| **waremax** | Deterministic simulator &amp; RL benchmark for warehouse robotics | [site](https://waremax.skelfresearch.com) · [docs](https://docs.skelfresearch.com/waremax) · [code](https://github.com/Skelf-Research/waremax) |
+| **waremax** | Deterministic simulator &amp; RL benchmark for warehouse robotics | [site](https://waremax.skelfresearch.com) · [docs](https://docs.skelfresearch.com/waremax) · [code](https://github.com/skelf-labs/waremax) |
 
 </details>
 
-<details open>
-<summary><b>🔬 Neo Lab · hardware</b></summary>
+## 🔬 Skelf Labs
 
-Our silicon division: post-GPU chips for inference-first and agent-first computing. Rust-generated RTL, FPGA-validated, spec-first.
-
-| Project | | Links |
-|---|---|---|
-| **AXON-1** | Purpose-built LLM inference ASIC — 64 systolic GEMM tiles, hardware Flash Attention &amp; PagedAttention, 52-μop ISA in silicon | [code](https://github.com/Skelf-Research/axon-1) |
-| **POLIS** | Secure, agent-oriented manycore SoC — RISC-V core array, hardware mailboxes, XY-routed NoC, per-agent enclaves | [code](https://github.com/Skelf-Research/polis) |
-
-</details>
+Our neo lab has its own org: **[Skelf Labs](https://github.com/skelf-labs)**. It holds model research (memory-native models, weight-space programming, small-model families), GPU runtimes ([gpuemu](https://github.com/skelf-labs/gpuemu), gpuabi, obuka), silicon (AXON-1, POLIS) and simulation (popgen, rus, [waremax](https://github.com/skelf-labs/waremax)).
 
 ## 🧪 Why we build in the open
 
