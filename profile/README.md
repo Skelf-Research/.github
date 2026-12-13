@@ -95,7 +95,7 @@ We don't write papers and leave the code as an exercise for the reader. Every pr
 
 ## 🔬 Skelf Labs
 
-Our neo AI lab works from model weights down to silicon: **[Skelf Labs](https://github.com/skelf-labs)**. Open releases there include [gpuemu](https://github.com/skelf-labs/gpuemu) and [waremax](https://github.com/skelf-labs/waremax).
+**[Skelf Labs](https://github.com/skelf-labs)** is a neo AI lab working from model weights down to silicon. Open releases there include [gpuemu](https://github.com/skelf-labs/gpuemu) and [waremax](https://github.com/skelf-labs/waremax).
 
 ## 🧪 Why we build in the open
 
