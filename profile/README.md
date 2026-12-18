@@ -108,3 +108,17 @@ We don't write papers and leave the code as an exercise for the reader. Every pr
 Star what's useful, open an issue, or send a PR — every repo welcomes contributions. Building something with our work, collaborating on research, or funding it? **[contact@skelfresearch.com](mailto:contact@skelfresearch.com)**
 
 <div align="center"><sub><b>Skelf Research Limited</b> · United Kingdom · Advancing AI through open science</sub></div>
+
+## Contributors
+
+<!-- contributors:start -->
+
+<p align="left">
+<a href="https://github.com/abhicris"><img src="https://github.com/abhicris.png?size=96" width="48" height="48" alt="abhicris" title="abhicris"></a>
+<a href="https://github.com/Aadithya-kl"><img src="https://github.com/Aadithya-kl.png?size=96" width="48" height="48" alt="Aadithya-kl" title="Aadithya-kl"></a>
+<a href="https://github.com/tavily-integrations"><img src="https://github.com/tavily-integrations.png?size=96" width="48" height="48" alt="tavily-integrations" title="tavily-integrations"></a>
+</p>
+
+Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3ASkelf-Research+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues) or say hello in [Discussions](https://github.com/orgs/Skelf-Research/discussions).
+
+<!-- contributors:end -->
