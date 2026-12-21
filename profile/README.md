@@ -64,6 +64,8 @@ How we work, and every public claim with its source and limits: [methods](https:
 
 ## Contributors
 
+Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/Skelf-Research/talent) so clients and employers can find your work.
+
 <!-- contributors:start -->
 
 <p align="left">
