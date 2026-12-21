@@ -38,7 +38,7 @@ Independent applied research from St Andrews, Scotland: reproducible experiments
 | **[anouk](https://github.com/Skelf-Research/anouk)** | Build AI-powered browser extensions in minutes, not days. | [site](https://anouk.skelfresearch.com) · [docs](https://docs.skelfresearch.com/anouk) |
 | **[direktor](https://github.com/Skelf-Research/direktor)** | Turn articles into narrated videos with a text-to-video pipeline. | [site](https://direktor.skelfresearch.com) · [docs](https://docs.skelfresearch.com/direktor) |
 
-Our lab work on model weights, GPU kernels and RL environments is at **[Skelf Labs](https://github.com/skelf-labs)**: [gpuemu](https://github.com/skelf-labs/gpuemu) catches GPU kernels that are silently wrong, without a GPU, and [waremax](https://github.com/governor-labs/waremax) is a deterministic warehouse simulator and RL benchmark.
+Our lab work on model weights, GPU kernels and RL environments is at **[Skelf Labs](https://github.com/skelf-labs)**: [gpuemu](https://github.com/skelf-labs/gpuemu) catches GPU kernels that are silently wrong, without a GPU, and [waremax](https://github.com/darg-labs/waremax) is a deterministic warehouse simulator and RL benchmark.
 
 ### Contribute
 
