@@ -63,7 +63,7 @@ Every repo above is open to contributions, and each has issues ready to pick up.
 - **mdcrawl + memwell:** both have the same LangChain, LlamaIndex and MCP integration issues, so what you learn on one carries over.
 - **a server + its Python client:** [mdcrawl](https://github.com/Skelf-Research/mdcrawl) with [mdcrawl-python](https://github.com/Skelf-Research/mdcrawl-python), [memwell](https://github.com/Skelf-Research/memwell) with [memwell-python](https://github.com/Skelf-Research/memwell-python). An API change usually needs a client change too.
 
-Merged a pull request? Add yourself to **[Skelf Research talent](https://github.com/Skelf-Research/talent)**, where your page links your merged work ([how to join](https://github.com/Skelf-Research/talent/blob/main/JOINING.md)). More in the [contributing guide](https://github.com/Skelf-Research/.github/blob/main/CONTRIBUTING.md) and [standing out as a contributor](https://github.com/Skelf-Research/.github/blob/main/STANDING-OUT.md).
+More in the [contributing guide](https://github.com/Skelf-Research/.github/blob/main/CONTRIBUTING.md) and [standing out as a contributor](https://github.com/Skelf-Research/.github/blob/main/STANDING-OUT.md).
 
 ### Open data
 
