@@ -30,7 +30,6 @@ Independent applied research from St Andrews, Scotland: reproducible experiments
 | **[placeprobe](https://github.com/Skelf-Research/placeprobe)** | Ask a vision model where a photo was taken: location and landmark guesses with reasoning and confidence. Self-hosted; strips GPS data from uploads. | |
 | **[embedcache](https://github.com/Skelf-Research/embedcache)** | Stop recomputing embeddings: generate them locally and cache them, with no API keys. | [site](https://embedcache.skelfresearch.com) · [docs](https://docs.skelfresearch.com/embedcache) |
 | **[memista](https://github.com/Skelf-Research/memista)** | A lightweight vector search library for Rust. | [site](https://memista.skelfresearch.com) · [docs](https://docs.skelfresearch.com/memista) |
-| **[numaperf](https://github.com/Skelf-Research/numaperf)** | Find out whether NUMA is behind your p99: a NUMA-first runtime for latency-critical Rust. | [site](https://numaperf.skelfresearch.com) · [docs](https://docs.skelfresearch.com/numaperf) |
 | **[savanty](https://github.com/Skelf-Research/savanty)** | Describe an optimisation problem in English and get a solution a constraint solver guarantees. | [site](https://savanty.skelfresearch.com) · [docs](https://docs.skelfresearch.com/savanty) |
 | **[compere](https://github.com/Skelf-Research/compere)** | Better rankings from fewer votes, using pairwise comparisons. | [site](https://compere.skelfresearch.com) · [docs](https://docs.skelfresearch.com/compere) |
 | **[l0l1](https://github.com/Skelf-Research/l0l1)** | A co-pilot for SQL: validates queries, detects PII and learns your patterns. | [site](https://l0l1.skelfresearch.com) · [docs](https://docs.skelfresearch.com/l0l1) |
@@ -47,6 +46,23 @@ Every repo above is open to contributions, and each has issues ready to pick up.
 - **Pick an issue:** start with a [`good first issue`](https://github.com/search?q=org%3ASkelf-Research+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues). Comment on it to claim it.
 - **Report what breaks:** a bug report with a minimal reproduction is a real contribution, and so is a benchmark that disagrees with ours.
 - **Ask or propose:** say hello or float an idea in [Discussions](https://github.com/orgs/Skelf-Research/discussions).
+
+**Pick a track.** Each link opens the open good first issues for that part of the org:
+
+- **Rust services and libraries** (polymathy, embedcache, memista): [good first issues](https://github.com/search?q=repo:Skelf-Research/polymathy+repo:Skelf-Research/embedcache+repo:Skelf-Research/memista+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **Python services and clients** (mdcrawl, memwell, placeprobe, savanty, compere, l0l1, direktor): [good first issues](https://github.com/search?q=repo:Skelf-Research/mdcrawl+repo:Skelf-Research/mdcrawl-python+repo:Skelf-Research/memwell+repo:Skelf-Research/memwell-python+repo:Skelf-Research/placeprobe+repo:Skelf-Research/savanty+repo:Skelf-Research/compere+repo:Skelf-Research/l0l1+repo:Skelf-Research/direktor+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **JavaScript and TypeScript** (anouk, slorg, perishable): [good first issues](https://github.com/search?q=repo:Skelf-Research/anouk+repo:Skelf-Research/slorg+repo:Skelf-Research/perishable+is:issue+is:open+label:%22good+first+issue%22&type=issues)
+- **No code: awesome lists and docs**: [list entries](https://github.com/search?q=repo:Skelf-Research/awesome-agent-memory+repo:Skelf-Research/awesome-embedding-infrastructure+repo:Skelf-Research/awesome-llm-web-crawling+repo:Skelf-Research/awesome-open-answer-engines+is:issue+is:open+label:%22good+first+issue%22&type=issues) · [documentation issues](https://github.com/search?q=org:Skelf-Research+is:issue+is:open+label:documentation&type=issues)
+- **Integrations** (LangChain, LlamaIndex and MCP adapters, container images, model endpoints): [integration issues](https://github.com/search?q=org:Skelf-Research+is:issue+is:open+label:integration&type=issues)
+
+**Finished one? Try a second project.** These pairs really fit together:
+
+- **polymathy + embedcache:** embedcache already serves the content-processor API polymathy calls. [polymathy#13](https://github.com/Skelf-Research/polymathy/issues/13) wires them into one `docker compose up`.
+- **embedcache + memista:** embedcache makes embeddings locally, memista stores and searches them.
+- **mdcrawl + memwell:** both have the same LangChain, LlamaIndex and MCP integration issues, so what you learn on one carries over.
+- **a server + its Python client:** [mdcrawl](https://github.com/Skelf-Research/mdcrawl) with [mdcrawl-python](https://github.com/Skelf-Research/mdcrawl-python), [memwell](https://github.com/Skelf-Research/memwell) with [memwell-python](https://github.com/Skelf-Research/memwell-python). An API change usually needs a client change too.
+
+More in the [contributing guide](https://github.com/Skelf-Research/.github/blob/main/CONTRIBUTING.md) and [standing out as a contributor](https://github.com/Skelf-Research/.github/blob/main/STANDING-OUT.md).
 
 ### Open data
 
