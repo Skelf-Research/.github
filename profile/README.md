@@ -85,9 +85,16 @@ Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/Sk
 <!-- contributors:start -->
 
 <p align="left">
+<a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
+<a href="https://github.com/Pybsama"><img src="https://github.com/Pybsama.png?size=96" width="48" height="48" alt="Pybsama" title="Pybsama"></a>
 <a href="https://github.com/abhicris"><img src="https://github.com/abhicris.png?size=96" width="48" height="48" alt="abhicris" title="abhicris"></a>
 <a href="https://github.com/Aadithya-kl"><img src="https://github.com/Aadithya-kl.png?size=96" width="48" height="48" alt="Aadithya-kl" title="Aadithya-kl"></a>
 <a href="https://github.com/tavily-integrations"><img src="https://github.com/tavily-integrations.png?size=96" width="48" height="48" alt="tavily-integrations" title="tavily-integrations"></a>
+<a href="https://github.com/maxlongartist"><img src="https://github.com/maxlongartist.png?size=96" width="48" height="48" alt="maxlongartist" title="maxlongartist"></a>
+<a href="https://github.com/jwalith4418-Mj"><img src="https://github.com/jwalith4418-Mj.png?size=96" width="48" height="48" alt="jwalith4418-Mj" title="jwalith4418-Mj"></a>
+<a href="https://github.com/VENKATESH7569"><img src="https://github.com/VENKATESH7569.png?size=96" width="48" height="48" alt="VENKATESH7569" title="VENKATESH7569"></a>
+<a href="https://github.com/Song-d-s"><img src="https://github.com/Song-d-s.png?size=96" width="48" height="48" alt="Song-d-s" title="Song-d-s"></a>
+<a href="https://github.com/Shiva-Chunbuk"><img src="https://github.com/Shiva-Chunbuk.png?size=96" width="48" height="48" alt="Shiva-Chunbuk" title="Shiva-Chunbuk"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3ASkelf-Research+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues) or say hello in [Discussions](https://github.com/orgs/Skelf-Research/discussions).
