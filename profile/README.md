@@ -102,6 +102,8 @@ Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/Sk
 <a href="https://github.com/ShahadatTest"><img src="https://github.com/ShahadatTest.png?size=96" width="48" height="48" alt="ShahadatTest" title="ShahadatTest"></a>
 <a href="https://github.com/shubhansh13"><img src="https://github.com/shubhansh13.png?size=96" width="48" height="48" alt="shubhansh13" title="shubhansh13"></a>
 <a href="https://github.com/volkan-creator"><img src="https://github.com/volkan-creator.png?size=96" width="48" height="48" alt="volkan-creator" title="volkan-creator"></a>
+<a href="https://github.com/h1a2r3s4h"><img src="https://github.com/h1a2r3s4h.png?size=96" width="48" height="48" alt="h1a2r3s4h" title="h1a2r3s4h"></a>
+<a href="https://github.com/qiaobochi040726-source"><img src="https://github.com/qiaobochi040726-source.png?size=96" width="48" height="48" alt="qiaobochi040726-source" title="qiaobochi040726-source"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3ASkelf-Research+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues) or say hello in [Discussions](https://github.com/orgs/Skelf-Research/discussions).
