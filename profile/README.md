@@ -85,8 +85,15 @@ Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/Sk
 <!-- contributors:start -->
 
 <p align="left">
+<a href="https://github.com/atirupati7"><img src="https://github.com/atirupati7.png?size=96" width="48" height="48" alt="atirupati7" title="atirupati7"></a>
+<a href="https://github.com/ShahadatTest"><img src="https://github.com/ShahadatTest.png?size=96" width="48" height="48" alt="ShahadatTest" title="ShahadatTest"></a>
+<a href="https://github.com/sabizzy"><img src="https://github.com/sabizzy.png?size=96" width="48" height="48" alt="sabizzy" title="sabizzy"></a>
+<a href="https://github.com/AhmadBilalDSA"><img src="https://github.com/AhmadBilalDSA.png?size=96" width="48" height="48" alt="AhmadBilalDSA" title="AhmadBilalDSA"></a>
 <a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
 <a href="https://github.com/Pybsama"><img src="https://github.com/Pybsama.png?size=96" width="48" height="48" alt="Pybsama" title="Pybsama"></a>
+<a href="https://github.com/riyagoyal08010-glitch"><img src="https://github.com/riyagoyal08010-glitch.png?size=96" width="48" height="48" alt="riyagoyal08010-glitch" title="riyagoyal08010-glitch"></a>
+<a href="https://github.com/volkan-creator"><img src="https://github.com/volkan-creator.png?size=96" width="48" height="48" alt="volkan-creator" title="volkan-creator"></a>
+<a href="https://github.com/h1a2r3s4h"><img src="https://github.com/h1a2r3s4h.png?size=96" width="48" height="48" alt="h1a2r3s4h" title="h1a2r3s4h"></a>
 <a href="https://github.com/abhicris"><img src="https://github.com/abhicris.png?size=96" width="48" height="48" alt="abhicris" title="abhicris"></a>
 <a href="https://github.com/Aadithya-kl"><img src="https://github.com/Aadithya-kl.png?size=96" width="48" height="48" alt="Aadithya-kl" title="Aadithya-kl"></a>
 <a href="https://github.com/tavily-integrations"><img src="https://github.com/tavily-integrations.png?size=96" width="48" height="48" alt="tavily-integrations" title="tavily-integrations"></a>
@@ -95,6 +102,9 @@ Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/Sk
 <a href="https://github.com/VENKATESH7569"><img src="https://github.com/VENKATESH7569.png?size=96" width="48" height="48" alt="VENKATESH7569" title="VENKATESH7569"></a>
 <a href="https://github.com/Song-d-s"><img src="https://github.com/Song-d-s.png?size=96" width="48" height="48" alt="Song-d-s" title="Song-d-s"></a>
 <a href="https://github.com/Shiva-Chunbuk"><img src="https://github.com/Shiva-Chunbuk.png?size=96" width="48" height="48" alt="Shiva-Chunbuk" title="Shiva-Chunbuk"></a>
+<a href="https://github.com/shubhansh13"><img src="https://github.com/shubhansh13.png?size=96" width="48" height="48" alt="shubhansh13" title="shubhansh13"></a>
+<a href="https://github.com/qiaobochi040726-source"><img src="https://github.com/qiaobochi040726-source.png?size=96" width="48" height="48" alt="qiaobochi040726-source" title="qiaobochi040726-source"></a>
+<a href="https://github.com/Lazarus-coder"><img src="https://github.com/Lazarus-coder.png?size=96" width="48" height="48" alt="Lazarus-coder" title="Lazarus-coder"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3ASkelf-Research+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues) or say hello in [Discussions](https://github.com/orgs/Skelf-Research/discussions).
