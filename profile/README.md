@@ -91,6 +91,7 @@ Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/Sk
 <a href="https://github.com/AhmadBilalDSA"><img src="https://github.com/AhmadBilalDSA.png?size=96" width="48" height="48" alt="AhmadBilalDSA" title="AhmadBilalDSA"></a>
 <a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
 <a href="https://github.com/Pybsama"><img src="https://github.com/Pybsama.png?size=96" width="48" height="48" alt="Pybsama" title="Pybsama"></a>
+<a href="https://github.com/brevitywithorion"><img src="https://github.com/brevitywithorion.png?size=96" width="48" height="48" alt="brevitywithorion" title="brevitywithorion"></a>
 <a href="https://github.com/riyagoyal08010-glitch"><img src="https://github.com/riyagoyal08010-glitch.png?size=96" width="48" height="48" alt="riyagoyal08010-glitch" title="riyagoyal08010-glitch"></a>
 <a href="https://github.com/volkan-creator"><img src="https://github.com/volkan-creator.png?size=96" width="48" height="48" alt="volkan-creator" title="volkan-creator"></a>
 <a href="https://github.com/h1a2r3s4h"><img src="https://github.com/h1a2r3s4h.png?size=96" width="48" height="48" alt="h1a2r3s4h" title="h1a2r3s4h"></a>
@@ -104,6 +105,8 @@ Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/Sk
 <a href="https://github.com/Shiva-Chunbuk"><img src="https://github.com/Shiva-Chunbuk.png?size=96" width="48" height="48" alt="Shiva-Chunbuk" title="Shiva-Chunbuk"></a>
 <a href="https://github.com/shubhansh13"><img src="https://github.com/shubhansh13.png?size=96" width="48" height="48" alt="shubhansh13" title="shubhansh13"></a>
 <a href="https://github.com/qiaobochi040726-source"><img src="https://github.com/qiaobochi040726-source.png?size=96" width="48" height="48" alt="qiaobochi040726-source" title="qiaobochi040726-source"></a>
+<a href="https://github.com/isa-2004"><img src="https://github.com/isa-2004.png?size=96" width="48" height="48" alt="isa-2004" title="isa-2004"></a>
+<a href="https://github.com/ShashankS1011"><img src="https://github.com/ShashankS1011.png?size=96" width="48" height="48" alt="ShashankS1011" title="ShashankS1011"></a>
 <a href="https://github.com/Lazarus-coder"><img src="https://github.com/Lazarus-coder.png?size=96" width="48" height="48" alt="Lazarus-coder" title="Lazarus-coder"></a>
 </p>
 
