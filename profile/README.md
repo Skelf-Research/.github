@@ -108,6 +108,7 @@ Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/Sk
 <a href="https://github.com/isa-2004"><img src="https://github.com/isa-2004.png?size=96" width="48" height="48" alt="isa-2004" title="isa-2004"></a>
 <a href="https://github.com/ShashankS1011"><img src="https://github.com/ShashankS1011.png?size=96" width="48" height="48" alt="ShashankS1011" title="ShashankS1011"></a>
 <a href="https://github.com/Lazarus-coder"><img src="https://github.com/Lazarus-coder.png?size=96" width="48" height="48" alt="Lazarus-coder" title="Lazarus-coder"></a>
+<a href="https://github.com/JoseFernandoMunguiaZertuche"><img src="https://github.com/JoseFernandoMunguiaZertuche.png?size=96" width="48" height="48" alt="JoseFernandoMunguiaZertuche" title="JoseFernandoMunguiaZertuche"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/search?q=org%3ASkelf-Research+label%3A%22good+first+issue%22+is%3Aissue+is%3Aopen&type=issues) or say hello in [Discussions](https://github.com/orgs/Skelf-Research/discussions).
